@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  background: #0a0a0f;
+  color: #e8e9ee;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #0a0a0f; }
+::-webkit-scrollbar-thumb { background: #22232e; border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: #2e2f3a; }
+
+.glow {
+  background: radial-gradient(60% 60% at 50% 0%, rgba(255,95,21,0.18) 0%, rgba(124,58,237,0.10) 40%, transparent 80%);
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+.dot-pulse { animation: pulse-dot 1.2s ease-in-out infinite; }
